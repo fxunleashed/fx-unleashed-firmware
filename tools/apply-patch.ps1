@@ -27,7 +27,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 # (the default can't be written in the parameter block: $PSScriptRoot is empty there in Windows PowerShell 5.1)
-if (-not $Patch) { $Patch = Join-Path (Split-Path -Parent $PSScriptRoot) "patches\build9.fxpatch.json" }
+if (-not $Patch) { $Patch = Join-Path (Split-Path -Parent $PSScriptRoot) "patches\build10.fxpatch.json" }
 
 function Fail([string]$message, [int]$code = 1) { Write-Host ""; Write-Host "STOPPED: $message" -ForegroundColor Red; exit $code }
 

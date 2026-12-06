@@ -60,7 +60,7 @@ None of this is needed to install it.
 Each release shows the file's SHA-256 fingerprint and size (also in `SHA256SUMS.txt`). In PowerShell, in the folder with the file:
 
 ```
-Get-FileHash .\FXUnleashed-firmware-build9.sfu
+Get-FileHash .\FXUnleashed-firmware-build10.sfu
 ```
 
 The result must match exactly. If it doesn't, don't use the file. Simagic's original in SimPro's folder should read
